@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#eeefec">
+  <title>den — a clearer everyday</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 80 80'%3E%3Crect width='80' height='80' rx='24' fill='%23405a4a'/%3E%3Ctext x='22' y='59' fill='white' font-size='60' font-family='Georgia'%3Ed%3C/text%3E%3C/svg%3E">
+  <link rel="stylesheet" href="styles.css">
+  <script src="refined.js" defer></script>
+  <script src="app.js" defer></script>
+</head>
+<body class="refining">
+  <header class="studio-head">
+    <a class="studio-brand" href="./" aria-label="den prototype home">den<span class="brand-dot"></span></a>
+    <span class="studio-description">A little less remembering.<br>A little more being there.</span>
+    <button class="reset-button" id="reset">Reset demo</button>
+  </header>
+  <main>
+    <section class="intro">
+      <div><h1>A clearer everyday.</h1><p>Companion’s focus. Playroom’s quick actions and check-ins.</p></div>
+      <p class="prototype-note">Interactive design study<br>Sample data · scripted voice · no account</p>
+    </section>
+    <div class="toolbar">
+      <nav class="scenario-tabs" aria-label="Preview flow">
+        <button class="selected" data-scene="today" aria-pressed="true">Everyday</button>
+        <button data-scene="voice" aria-pressed="false">Voice capture</button>
+        <button data-scene="checkin" aria-pressed="false">Health check-in</button>
+        <button data-scene="widgets" aria-pressed="false">Widgets & alerts</button>
+      </nav>
+      <button class="reset-button" id="compare-originals" aria-pressed="false">Compare original directions</button>
+    </div>
+    <nav class="mobile-styles" aria-label="Design direction">
+      <button data-style="playroom" class="selected" aria-pressed="true">Playroom</button>
+      <button data-style="still" aria-pressed="false">Still</button>
+      <button data-style="companion" aria-pressed="false">Companion</button>
+    </nav>
+    <div class="refinement-layout"><aside class="refinement-notes"><h2>One clear place to start.</h2><p>The next care task leads. Quick actions sit below it for the things that happen outside a routine.</p><h3>Context, not another filter</h3><p>Kaddu and Imli open their profiles. Choose a cat only when the action needs one.</p><h3>Less effort after every tap</h3><p>Completed care gives way to what’s next. The saved receipt stays easy to review or undo.</p><h3>Glass with a purpose</h3><p>Floating navigation and capture share a glass layer. Health details and care actions stay on solid, readable surfaces.</p><small>Browser approximation only. Native Liquid Glass, haptics, speech and shared sync are still to be built.</small></aside><section class="comparison" aria-label="Interactive cat care prototype" id="comparison"></section></div>
+    <footer class="studio-footer"><span>Built to compare a feeling, not choose a feature list.</span><span>Try a routine → review the receipt → undo it.</span></footer>
+  </main>
+</body>
+</html>

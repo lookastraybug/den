@@ -1,0 +1,694 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		058501E5DAAD345D8C4FFD06 /* LabelAnalysisTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 80B2E98D78D5413B86DE4C27 /* LabelAnalysisTests.swift */; };
+		105478C88CFF704F0C9D4FBD /* CareModels.swift in Sources */ = {isa = PBXBuildFile; fileRef = 315D25F0F13F53EC7E874DF1 /* CareModels.swift */; };
+		1267B2ABA8929C052C799715 /* DayOverview.swift in Sources */ = {isa = PBXBuildFile; fileRef = 71C077CE926375C4E7DCB47C /* DayOverview.swift */; };
+		1D19E35CF2F2442B622BE98D /* HistoryViews.swift in Sources */ = {isa = PBXBuildFile; fileRef = AF01A74F296622A9B3EC2258 /* HistoryViews.swift */; };
+		21CCBA4CABF4FAF931A2613F /* DayOverviewTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 04ACAE5D209B059A962EF1CD /* DayOverviewTests.swift */; };
+		22B024DB994D1805DFE1DE02 /* HealthModels.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4C4858CBA09BD3D10CF13EE5 /* HealthModels.swift */; };
+		2B7DCC9046DAC80DF0DDFA37 /* HealthFlows.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5F0C9A98189D528E45632A6C /* HealthFlows.swift */; };
+		2D99F2B6EF5CEF9B85A4C98A /* CaptureView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7B5D171559994962ECAE665A /* CaptureView.swift */; };
+		53DC103AEBFB86590B8B47FF /* DenWidgets.appex in Embed Foundation Extensions */ = {isa = PBXBuildFile; fileRef = C95A901BB5375B439A44A28D /* DenWidgets.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+		5AF16FE00CB001FF436FBC35 /* DenWidgets.swift in Sources */ = {isa = PBXBuildFile; fileRef = AC7ABBC66FC1C439BD5319D2 /* DenWidgets.swift */; };
+		5C4986AD7065EB3898749B85 /* FoodFlows.swift in Sources */ = {isa = PBXBuildFile; fileRef = 233086520C7F6AA73C793EEC /* FoodFlows.swift */; };
+		718B08A835F5C4C8707724DC /* IconLibrary.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8C064E06AEFCED48240DE9CC /* IconLibrary.swift */; };
+		73FB0C0E547E9ECEC5B981BC /* CareStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = 061D4280ACECE6757C0EC2DF /* CareStore.swift */; };
+		7B007E422A714BC8323861C2 /* RootView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 241DE37D9A042F183B3CA901 /* RootView.swift */; };
+		7B6A62C4DBC26F4910447FB9 /* ReminderService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3A0DADB86A08E281601CABB7 /* ReminderService.swift */; };
+		7C4D0CD905CE826258D30A0E /* QuickLogView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 02A068F43211D2019E3AB106 /* QuickLogView.swift */; };
+		7F1C53D22F48D4036243519C /* TodayView.swift in Sources */ = {isa = PBXBuildFile; fileRef = C1756AFC0EF8C08C3AC6F5A5 /* TodayView.swift */; };
+		8206FAF4BAF5ED299F2BC66A /* DayOverviewCard.swift in Sources */ = {isa = PBXBuildFile; fileRef = ACBEEAA0D9035DC42224E275 /* DayOverviewCard.swift */; };
+		881A9E715322ACFCC2677BF8 /* Gabarito-Bold.ttf in Resources */ = {isa = PBXBuildFile; fileRef = C084F608FDA7713BC8565693 /* Gabarito-Bold.ttf */; };
+		8980ED2440846D0281C1E1BA /* VisitFlows.swift in Sources */ = {isa = PBXBuildFile; fileRef = 66A891D2DBEFCC0B93D26429 /* VisitFlows.swift */; };
+		9BD455CA1ABCC6B4FC40AB0E /* OFL.txt in Resources */ = {isa = PBXBuildFile; fileRef = 2C895AF22881EFA42D306699 /* OFL.txt */; };
+		A4753715365CEF922FFEF39C /* Gabarito-SemiBold.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 69AEC4383304B80A7DF612C2 /* Gabarito-SemiBold.ttf */; };
+		A9AE13CE520B0295077BF115 /* DocumentFlows.swift in Sources */ = {isa = PBXBuildFile; fileRef = CBCA1ED216BD823B8BF445A0 /* DocumentFlows.swift */; };
+		B0505E3F4A0A552C7878FEDC /* CareStoreTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 18EC106106FFC46B4E4FE6F9 /* CareStoreTests.swift */; };
+		BA5C19F257323565DD4EDB06 /* SetupViews.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2793AFD1BC26F117E8398261 /* SetupViews.swift */; };
+		C07513FCE09A04093AF9DDBF /* CheckInView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B704FD0FF6E5D6008A7395C1 /* CheckInView.swift */; };
+		C8DF6B456D7238B918029C58 /* DenApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = C2090BBE6491B82B6CCD3D7E /* DenApp.swift */; };
+		CB4391B699DE152DD4F6B1D3 /* DesignSystem.swift in Sources */ = {isa = PBXBuildFile; fileRef = 76F46AFA8832D56E4A45A24C /* DesignSystem.swift */; };
+		CBEEFA43AD75251AC6828379 /* LabelAnalysisService.swift in Sources */ = {isa = PBXBuildFile; fileRef = E4FAC5D40174C7A065890887 /* LabelAnalysisService.swift */; };
+		D09FEFB2477A7EC75B5A8D23 /* CaptureService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7F756CFFD0C5AC754534A2C6 /* CaptureService.swift */; };
+		D2961B1D956857902BCE77B4 /* MedicationFlows.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5973570243A13C8FF3FEA0CC /* MedicationFlows.swift */; };
+		F57D7873E770B945323D1C2A /* LabelScanView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 446C493C461D34309DE5C5B7 /* LabelScanView.swift */; };
+		F8188470A70DB32B15CDB89B /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 17BA071E8C8AB61BB9FA42BA /* Assets.xcassets */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		8AF998D48B5A2E25AAD14718 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 59758B2B361171CF41A04151 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 5516E8F5C3346F9DA3DC37E4;
+			remoteInfo = DenWidgets;
+		};
+		C2333342D55DCA10A4A5521E /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 59758B2B361171CF41A04151 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = C77EFACC87697102AD25CA3D;
+			remoteInfo = Den;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXCopyFilesBuildPhase section */
+		60DD8ABB3A5271E036E9FE12 /* Embed Foundation Extensions */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "";
+			dstSubfolderSpec = 13;
+			files = (
+				53DC103AEBFB86590B8B47FF /* DenWidgets.appex in Embed Foundation Extensions */,
+			);
+			name = "Embed Foundation Extensions";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXCopyFilesBuildPhase section */
+
+/* Begin PBXFileReference section */
+		02A068F43211D2019E3AB106 /* QuickLogView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = QuickLogView.swift; sourceTree = "<group>"; };
+		04ACAE5D209B059A962EF1CD /* DayOverviewTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DayOverviewTests.swift; sourceTree = "<group>"; };
+		061D4280ACECE6757C0EC2DF /* CareStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CareStore.swift; sourceTree = "<group>"; };
+		17BA071E8C8AB61BB9FA42BA /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		18EC106106FFC46B4E4FE6F9 /* CareStoreTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CareStoreTests.swift; sourceTree = "<group>"; };
+		233086520C7F6AA73C793EEC /* FoodFlows.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FoodFlows.swift; sourceTree = "<group>"; };
+		241DE37D9A042F183B3CA901 /* RootView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RootView.swift; sourceTree = "<group>"; };
+		2793AFD1BC26F117E8398261 /* SetupViews.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SetupViews.swift; sourceTree = "<group>"; };
+		2C895AF22881EFA42D306699 /* OFL.txt */ = {isa = PBXFileReference; lastKnownFileType = text; path = OFL.txt; sourceTree = "<group>"; };
+		315D25F0F13F53EC7E874DF1 /* CareModels.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CareModels.swift; sourceTree = "<group>"; };
+		3A0DADB86A08E281601CABB7 /* ReminderService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ReminderService.swift; sourceTree = "<group>"; };
+		446C493C461D34309DE5C5B7 /* LabelScanView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LabelScanView.swift; sourceTree = "<group>"; };
+		4C4858CBA09BD3D10CF13EE5 /* HealthModels.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HealthModels.swift; sourceTree = "<group>"; };
+		5973570243A13C8FF3FEA0CC /* MedicationFlows.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MedicationFlows.swift; sourceTree = "<group>"; };
+		5F0C9A98189D528E45632A6C /* HealthFlows.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HealthFlows.swift; sourceTree = "<group>"; };
+		66A891D2DBEFCC0B93D26429 /* VisitFlows.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = VisitFlows.swift; sourceTree = "<group>"; };
+		69AEC4383304B80A7DF612C2 /* Gabarito-SemiBold.ttf */ = {isa = PBXFileReference; lastKnownFileType = file; path = "Gabarito-SemiBold.ttf"; sourceTree = "<group>"; };
+		71C077CE926375C4E7DCB47C /* DayOverview.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DayOverview.swift; sourceTree = "<group>"; };
+		76F46AFA8832D56E4A45A24C /* DesignSystem.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DesignSystem.swift; sourceTree = "<group>"; };
+		7B5D171559994962ECAE665A /* CaptureView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CaptureView.swift; sourceTree = "<group>"; };
+		7F756CFFD0C5AC754534A2C6 /* CaptureService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CaptureService.swift; sourceTree = "<group>"; };
+		80B2E98D78D5413B86DE4C27 /* LabelAnalysisTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LabelAnalysisTests.swift; sourceTree = "<group>"; };
+		8C064E06AEFCED48240DE9CC /* IconLibrary.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = IconLibrary.swift; sourceTree = "<group>"; };
+		8E9940552CC38D2C9FAF48F3 /* Den.app */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.application; path = Den.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		AC7ABBC66FC1C439BD5319D2 /* DenWidgets.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DenWidgets.swift; sourceTree = "<group>"; };
+		ACBEEAA0D9035DC42224E275 /* DayOverviewCard.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DayOverviewCard.swift; sourceTree = "<group>"; };
+		AF01A74F296622A9B3EC2258 /* HistoryViews.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HistoryViews.swift; sourceTree = "<group>"; };
+		AF30419CABF7489A5EB99BFF /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = Info.plist; sourceTree = "<group>"; };
+		B15CBF8EF69E08FE1ED76C07 /* DenTests.xctest */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.cfbundle; path = DenTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		B704FD0FF6E5D6008A7395C1 /* CheckInView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CheckInView.swift; sourceTree = "<group>"; };
+		C084F608FDA7713BC8565693 /* Gabarito-Bold.ttf */ = {isa = PBXFileReference; lastKnownFileType = file; path = "Gabarito-Bold.ttf"; sourceTree = "<group>"; };
+		C1756AFC0EF8C08C3AC6F5A5 /* TodayView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TodayView.swift; sourceTree = "<group>"; };
+		C2090BBE6491B82B6CCD3D7E /* DenApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DenApp.swift; sourceTree = "<group>"; };
+		C95A901BB5375B439A44A28D /* DenWidgets.appex */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = "wrapper.app-extension"; path = DenWidgets.appex; sourceTree = BUILT_PRODUCTS_DIR; };
+		CBCA1ED216BD823B8BF445A0 /* DocumentFlows.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DocumentFlows.swift; sourceTree = "<group>"; };
+		E44E63B213C888C808C1D7DE /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = Info.plist; sourceTree = "<group>"; };
+		E4FAC5D40174C7A065890887 /* LabelAnalysisService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LabelAnalysisService.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXGroup section */
+		07B652C7EC9D45A7FF176136 /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				7B5D171559994962ECAE665A /* CaptureView.swift */,
+				B704FD0FF6E5D6008A7395C1 /* CheckInView.swift */,
+				ACBEEAA0D9035DC42224E275 /* DayOverviewCard.swift */,
+				76F46AFA8832D56E4A45A24C /* DesignSystem.swift */,
+				CBCA1ED216BD823B8BF445A0 /* DocumentFlows.swift */,
+				233086520C7F6AA73C793EEC /* FoodFlows.swift */,
+				5F0C9A98189D528E45632A6C /* HealthFlows.swift */,
+				AF01A74F296622A9B3EC2258 /* HistoryViews.swift */,
+				8C064E06AEFCED48240DE9CC /* IconLibrary.swift */,
+				446C493C461D34309DE5C5B7 /* LabelScanView.swift */,
+				5973570243A13C8FF3FEA0CC /* MedicationFlows.swift */,
+				02A068F43211D2019E3AB106 /* QuickLogView.swift */,
+				241DE37D9A042F183B3CA901 /* RootView.swift */,
+				2793AFD1BC26F117E8398261 /* SetupViews.swift */,
+				C1756AFC0EF8C08C3AC6F5A5 /* TodayView.swift */,
+				66A891D2DBEFCC0B93D26429 /* VisitFlows.swift */,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+		2A2AB22A2B542AB459960BD1 /* Den */ = {
+			isa = PBXGroup;
+			children = (
+				C2090BBE6491B82B6CCD3D7E /* DenApp.swift */,
+				AF30419CABF7489A5EB99BFF /* Info.plist */,
+				3CB0EC303B2ADBA4BC23CA2C /* Models */,
+				C5F8BFEFF08A14D4D6599083 /* Resources */,
+				9B8AA0231267A3CA8ECB2969 /* Services */,
+				07B652C7EC9D45A7FF176136 /* Views */,
+			);
+			path = Den;
+			sourceTree = "<group>";
+		};
+		3CB0EC303B2ADBA4BC23CA2C /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				315D25F0F13F53EC7E874DF1 /* CareModels.swift */,
+				061D4280ACECE6757C0EC2DF /* CareStore.swift */,
+				71C077CE926375C4E7DCB47C /* DayOverview.swift */,
+				4C4858CBA09BD3D10CF13EE5 /* HealthModels.swift */,
+			);
+			path = Models;
+			sourceTree = "<group>";
+		};
+		43C1AF5C105F8857206CF4BD = {
+			isa = PBXGroup;
+			children = (
+				2A2AB22A2B542AB459960BD1 /* Den */,
+				E711815219C4D058235C608E /* DenTests */,
+				E2768C6AC08A6B6DBFB83CD4 /* DenWidgets */,
+				5A21595B09A191560130BACD /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		5A21595B09A191560130BACD /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				8E9940552CC38D2C9FAF48F3 /* Den.app */,
+				B15CBF8EF69E08FE1ED76C07 /* DenTests.xctest */,
+				C95A901BB5375B439A44A28D /* DenWidgets.appex */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		9B8AA0231267A3CA8ECB2969 /* Services */ = {
+			isa = PBXGroup;
+			children = (
+				7F756CFFD0C5AC754534A2C6 /* CaptureService.swift */,
+				E4FAC5D40174C7A065890887 /* LabelAnalysisService.swift */,
+				3A0DADB86A08E281601CABB7 /* ReminderService.swift */,
+			);
+			path = Services;
+			sourceTree = "<group>";
+		};
+		BC833B8865F56380C58111BC /* Fonts */ = {
+			isa = PBXGroup;
+			children = (
+				C084F608FDA7713BC8565693 /* Gabarito-Bold.ttf */,
+				69AEC4383304B80A7DF612C2 /* Gabarito-SemiBold.ttf */,
+				2C895AF22881EFA42D306699 /* OFL.txt */,
+			);
+			path = Fonts;
+			sourceTree = "<group>";
+		};
+		C5F8BFEFF08A14D4D6599083 /* Resources */ = {
+			isa = PBXGroup;
+			children = (
+				17BA071E8C8AB61BB9FA42BA /* Assets.xcassets */,
+				BC833B8865F56380C58111BC /* Fonts */,
+			);
+			path = Resources;
+			sourceTree = "<group>";
+		};
+		E2768C6AC08A6B6DBFB83CD4 /* DenWidgets */ = {
+			isa = PBXGroup;
+			children = (
+				AC7ABBC66FC1C439BD5319D2 /* DenWidgets.swift */,
+				E44E63B213C888C808C1D7DE /* Info.plist */,
+			);
+			path = DenWidgets;
+			sourceTree = "<group>";
+		};
+		E711815219C4D058235C608E /* DenTests */ = {
+			isa = PBXGroup;
+			children = (
+				18EC106106FFC46B4E4FE6F9 /* CareStoreTests.swift */,
+				04ACAE5D209B059A962EF1CD /* DayOverviewTests.swift */,
+				80B2E98D78D5413B86DE4C27 /* LabelAnalysisTests.swift */,
+			);
+			path = DenTests;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		5516E8F5C3346F9DA3DC37E4 /* DenWidgets */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 9279AFF295A0126D17849BFA /* Build configuration list for PBXNativeTarget "DenWidgets" */;
+			buildPhases = (
+				54B9735B7F62A98A3A89AA10 /* Sources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = DenWidgets;
+			packageProductDependencies = (
+			);
+			productName = DenWidgets;
+			productReference = C95A901BB5375B439A44A28D /* DenWidgets.appex */;
+			productType = "com.apple.product-type.app-extension";
+		};
+		C77EFACC87697102AD25CA3D /* Den */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 6E027A9D78FBD00A59FD9E96 /* Build configuration list for PBXNativeTarget "Den" */;
+			buildPhases = (
+				7BF1E2C79C5DAD1E0DF9E807 /* Sources */,
+				D329EC2803C89857E1008E7F /* Resources */,
+				60DD8ABB3A5271E036E9FE12 /* Embed Foundation Extensions */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				C51393166E7AD438D53672EA /* PBXTargetDependency */,
+			);
+			name = Den;
+			packageProductDependencies = (
+			);
+			productName = Den;
+			productReference = 8E9940552CC38D2C9FAF48F3 /* Den.app */;
+			productType = "com.apple.product-type.application";
+		};
+		F7D3A7C481592F5B4BAB62A8 /* DenTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = CB426D5BBB5203BF9CEDE4A8 /* Build configuration list for PBXNativeTarget "DenTests" */;
+			buildPhases = (
+				3D15981BB7A08777E156FF0E /* Sources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				DD4996BDB7F6208AEAE69216 /* PBXTargetDependency */,
+			);
+			name = DenTests;
+			packageProductDependencies = (
+			);
+			productName = DenTests;
+			productReference = B15CBF8EF69E08FE1ED76C07 /* DenTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		59758B2B361171CF41A04151 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 1430;
+				TargetAttributes = {
+					5516E8F5C3346F9DA3DC37E4 = {
+						ProvisioningStyle = Automatic;
+					};
+					C77EFACC87697102AD25CA3D = {
+						ProvisioningStyle = Automatic;
+					};
+					F7D3A7C481592F5B4BAB62A8 = {
+						ProvisioningStyle = Automatic;
+					};
+				};
+			};
+			buildConfigurationList = D7E188C2464DA593E3E8EC6B /* Build configuration list for PBXProject "Den" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				en,
+			);
+			mainGroup = 43C1AF5C105F8857206CF4BD;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = 5A21595B09A191560130BACD /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				C77EFACC87697102AD25CA3D /* Den */,
+				5516E8F5C3346F9DA3DC37E4 /* DenWidgets */,
+				F7D3A7C481592F5B4BAB62A8 /* DenTests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		D329EC2803C89857E1008E7F /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				F8188470A70DB32B15CDB89B /* Assets.xcassets in Resources */,
+				881A9E715322ACFCC2677BF8 /* Gabarito-Bold.ttf in Resources */,
+				A4753715365CEF922FFEF39C /* Gabarito-SemiBold.ttf in Resources */,
+				9BD455CA1ABCC6B4FC40AB0E /* OFL.txt in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		3D15981BB7A08777E156FF0E /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				B0505E3F4A0A552C7878FEDC /* CareStoreTests.swift in Sources */,
+				21CCBA4CABF4FAF931A2613F /* DayOverviewTests.swift in Sources */,
+				058501E5DAAD345D8C4FFD06 /* LabelAnalysisTests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		54B9735B7F62A98A3A89AA10 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				5AF16FE00CB001FF436FBC35 /* DenWidgets.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		7BF1E2C79C5DAD1E0DF9E807 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				D09FEFB2477A7EC75B5A8D23 /* CaptureService.swift in Sources */,
+				2D99F2B6EF5CEF9B85A4C98A /* CaptureView.swift in Sources */,
+				105478C88CFF704F0C9D4FBD /* CareModels.swift in Sources */,
+				73FB0C0E547E9ECEC5B981BC /* CareStore.swift in Sources */,
+				C07513FCE09A04093AF9DDBF /* CheckInView.swift in Sources */,
+				1267B2ABA8929C052C799715 /* DayOverview.swift in Sources */,
+				8206FAF4BAF5ED299F2BC66A /* DayOverviewCard.swift in Sources */,
+				C8DF6B456D7238B918029C58 /* DenApp.swift in Sources */,
+				CB4391B699DE152DD4F6B1D3 /* DesignSystem.swift in Sources */,
+				A9AE13CE520B0295077BF115 /* DocumentFlows.swift in Sources */,
+				5C4986AD7065EB3898749B85 /* FoodFlows.swift in Sources */,
+				2B7DCC9046DAC80DF0DDFA37 /* HealthFlows.swift in Sources */,
+				22B024DB994D1805DFE1DE02 /* HealthModels.swift in Sources */,
+				1D19E35CF2F2442B622BE98D /* HistoryViews.swift in Sources */,
+				718B08A835F5C4C8707724DC /* IconLibrary.swift in Sources */,
+				CBEEFA43AD75251AC6828379 /* LabelAnalysisService.swift in Sources */,
+				F57D7873E770B945323D1C2A /* LabelScanView.swift in Sources */,
+				D2961B1D956857902BCE77B4 /* MedicationFlows.swift in Sources */,
+				7C4D0CD905CE826258D30A0E /* QuickLogView.swift in Sources */,
+				7B6A62C4DBC26F4910447FB9 /* ReminderService.swift in Sources */,
+				7B007E422A714BC8323861C2 /* RootView.swift in Sources */,
+				BA5C19F257323565DD4EDB06 /* SetupViews.swift in Sources */,
+				7F1C53D22F48D4036243519C /* TodayView.swift in Sources */,
+				8980ED2440846D0281C1E1BA /* VisitFlows.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		C51393166E7AD438D53672EA /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 5516E8F5C3346F9DA3DC37E4 /* DenWidgets */;
+			targetProxy = 8AF998D48B5A2E25AAD14718 /* PBXContainerItemProxy */;
+		};
+		DD4996BDB7F6208AEAE69216 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = C77EFACC87697102AD25CA3D /* Den */;
+			targetProxy = C2333342D55DCA10A4A5521E /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		3A1ACA44109C1D69CF34E5FE /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				CODE_SIGN_STYLE = Automatic;
+				COPY_PHASE_STRIP = NO;
+				CURRENT_PROJECT_VERSION = 1;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(inherited)",
+					"DEBUG=1",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 27.0;
+				MARKETING_VERSION = 0.1.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_STRICT_CONCURRENCY = complete;
+				SWIFT_VERSION = 6.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Debug;
+		};
+		449B174AFA15576A8D40DFDD /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = app.den.DenTests;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/Den.app/Den";
+			};
+			name = Debug;
+		};
+		765EC82F03736643EEB91FE8 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				CODE_SIGN_STYLE = Automatic;
+				COPY_PHASE_STRIP = NO;
+				CURRENT_PROJECT_VERSION = 1;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 27.0;
+				MARKETING_VERSION = 0.1.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_STRICT_CONCURRENCY = complete;
+				SWIFT_VERSION = 6.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Release;
+		};
+		9A548980890ACAE188368CD0 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				INFOPLIST_FILE = Den/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = den;
+				INFOPLIST_KEY_NSCameraUsageDescription = "Scan medicine labels, prescriptions and food packaging to fill in care details.";
+				INFOPLIST_KEY_NSMicrophoneUsageDescription = "Speak a care update to record meals, symptoms, and observations.";
+				INFOPLIST_KEY_NSSpeechRecognitionUsageDescription = "Turn your spoken care updates into text on your device.";
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = app.den.care;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		B94DC08995B78F0B31836C40 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = app.den.DenTests;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/Den.app/Den";
+			};
+			name = Release;
+		};
+		E1F93DBC597248B622F07621 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				INFOPLIST_FILE = DenWidgets/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = "den care";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = app.den.care.widgets;
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		EC99E2B5B67D347BCAABF1D1 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				INFOPLIST_FILE = Den/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = den;
+				INFOPLIST_KEY_NSCameraUsageDescription = "Scan medicine labels, prescriptions and food packaging to fill in care details.";
+				INFOPLIST_KEY_NSMicrophoneUsageDescription = "Speak a care update to record meals, symptoms, and observations.";
+				INFOPLIST_KEY_NSSpeechRecognitionUsageDescription = "Turn your spoken care updates into text on your device.";
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = app.den.care;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		F1D240FD759EDB3028DF0EF2 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				INFOPLIST_FILE = DenWidgets/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = "den care";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = app.den.care.widgets;
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		6E027A9D78FBD00A59FD9E96 /* Build configuration list for PBXNativeTarget "Den" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				9A548980890ACAE188368CD0 /* Debug */,
+				EC99E2B5B67D347BCAABF1D1 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		9279AFF295A0126D17849BFA /* Build configuration list for PBXNativeTarget "DenWidgets" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				F1D240FD759EDB3028DF0EF2 /* Debug */,
+				E1F93DBC597248B622F07621 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		CB426D5BBB5203BF9CEDE4A8 /* Build configuration list for PBXNativeTarget "DenTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				449B174AFA15576A8D40DFDD /* Debug */,
+				B94DC08995B78F0B31836C40 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		D7E188C2464DA593E3E8EC6B /* Build configuration list for PBXProject "Den" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				3A1ACA44109C1D69CF34E5FE /* Debug */,
+				765EC82F03736643EEB91FE8 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 59758B2B361171CF41A04151 /* Project object */;
+}

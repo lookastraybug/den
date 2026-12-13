@@ -1,0 +1,20 @@
+---
+description: Deploy meaningful verified iOS changes to Arya's paired iPhone
+alwaysApply: true
+---
+
+# iPhone OTA deployment
+
+After completing a significant, verified change to the native iOS app, run:
+
+```sh
+./ios/scripts/install-on-iphone.sh
+```
+
+A change is significant when it alters shipped Swift code, app resources, the widget, entitlements, dependencies, or Xcode project configuration. Do not deploy documentation-only, test-only, prototype-only, or unfinished/broken changes.
+
+Before deploying, run the relevant tests or build checks. The installer preserves `app.den.care` and its on-device data; never uninstall the app as part of an update.
+
+The phone must be unlocked, in Developer Mode, paired once by USB, and reachable by USB or on the same local Wi-Fi network. If it is unavailable, do not claim the update was delivered: report that the verified change is ready and give the exact installer command to retry.
+
+The Personal Team build expires after seven days. Do not imply that this local Wi-Fi workflow is internet-wide TestFlight distribution.

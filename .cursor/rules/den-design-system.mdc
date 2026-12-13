@@ -1,0 +1,18 @@
+---
+description: Loads den's design system before building or reviewing product UI
+alwaysApply: true
+---
+
+# den design system
+
+For any task that creates, changes, or reviews a feature, screen, component, interaction, or product copy:
+
+1. Read `ios/Design/Design-system.md` in full before planning or editing.
+2. Treat that document as the product-design source of truth.
+3. Reuse the tokens and components in `ios/Den/Views/DesignSystem.swift` and the semantic icons in `ios/Den/Views/IconLibrary.swift` before adding new UI primitives.
+4. Preserve the documented color roles, typography hierarchy, four-step vertical rhythm, button hierarchy, icon language, native Liquid Glass behavior, accessibility rules, and content principles.
+5. Do not introduce raw colors, arbitrary vertical gaps, raw feature-level icon names, custom glass effects, or a new component when an existing semantic primitive fits.
+6. If a user request intentionally changes the visual language, follow the request and update the implementation and `ios/Design/Design-system.md` together so they remain synchronized.
+7. Verify meaningful UI changes in the iOS Simulator and run the relevant test suite before handing off.
+
+The user's current request takes precedence if it explicitly conflicts with the design system.

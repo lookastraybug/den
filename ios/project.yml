@@ -1,0 +1,69 @@
+name: Den
+options:
+  bundleIdPrefix: app.den
+  deploymentTarget:
+    iOS: '27.0'
+settings:
+  base:
+    MARKETING_VERSION: 0.1.0
+    CURRENT_PROJECT_VERSION: 1
+    SWIFT_VERSION: '6.0'
+    SWIFT_STRICT_CONCURRENCY: complete
+    TARGETED_DEVICE_FAMILY: '1'
+    CODE_SIGN_STYLE: Automatic
+    GENERATE_INFOPLIST_FILE: YES
+targets:
+  Den:
+    type: application
+    platform: iOS
+    sources: [Den]
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: app.den.care
+        INFOPLIST_KEY_CFBundleDisplayName: den
+        INFOPLIST_KEY_UILaunchScreen_Generation: YES
+        INFOPLIST_KEY_NSCameraUsageDescription: Scan medicine labels, prescriptions and food packaging to fill in care details.
+        INFOPLIST_KEY_NSMicrophoneUsageDescription: Speak a care update to record meals, symptoms, and observations.
+        INFOPLIST_KEY_NSSpeechRecognitionUsageDescription: Turn your spoken care updates into text on your device.
+        INFOPLIST_KEY_UIApplicationSceneManifest_Generation: YES
+    info:
+      path: Den/Info.plist
+      properties:
+        CFBundleShortVersionString: "$(MARKETING_VERSION)"
+        CFBundleVersion: "$(CURRENT_PROJECT_VERSION)"
+        CFBundleURLTypes:
+          - CFBundleURLSchemes: [dencare]
+        UIAppFonts:
+          - Gabarito-SemiBold.ttf
+          - Gabarito-Bold.ttf
+    dependencies:
+      - target: DenWidgets
+  DenWidgets:
+    type: app-extension
+    platform: iOS
+    sources: [DenWidgets]
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: app.den.care.widgets
+        INFOPLIST_KEY_CFBundleDisplayName: den care
+        SKIP_INSTALL: YES
+    info:
+      path: DenWidgets/Info.plist
+      properties:
+        CFBundleShortVersionString: "$(MARKETING_VERSION)"
+        CFBundleVersion: "$(CURRENT_PROJECT_VERSION)"
+        NSExtension:
+          NSExtensionPointIdentifier: com.apple.widgetkit-extension
+  DenTests:
+    type: bundle.unit-test
+    platform: iOS
+    sources: [DenTests]
+    dependencies:
+      - target: Den
+schemes:
+  Den:
+    build:
+      targets:
+        Den: all
+    test:
+      targets: [DenTests]
